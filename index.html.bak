@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Página web del viaje de Miguel Ángel Izquierdo Martín a Ávila, su ciudad favorita." />
+  <title>Viaje a Ávila | Miguel Ángel Izquierdo Martín</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="cabecera" id="inicio">
+    <nav class="navegacion">
+      <a class="logo" href="#inicio">Ávila</a>
+      <button class="menu-boton" id="menuBoton" aria-label="Abrir menú">☰</button>
+      <ul class="menu" id="menu">
+        <li><a href="#historia">Historia</a></li>
+        <li><a href="#gastronomia">Gastronomía</a></li>
+        <li><a href="#rutas">Rutas</a></li>
+        <li><a href="#interes">Puntos de interés</a></li>
+        <li><a href="#turismo">Turismo</a></li>
+      </ul>
+    </nav>
+
+    <section class="hero">
+      <div class="hero-texto">
+        <p class="etiqueta">Destino de viaje</p>
+        <h1>Miguel Ángel Izquierdo Martín va a viajar a Ávila</h1>
+        <p class="subtitulo">Ávila es su ciudad favorita: una ciudad amurallada, histórica, monumental y perfecta para perderse sin prisa.</p>
+        <a class="boton" href="#turismo">Preparar la visita</a>
+      </div>
+      <figure class="hero-imagen">
+        <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Avila%20walls.jpg" alt="Murallas de Ávila" />
+        <figcaption>Murallas de Ávila, uno de sus grandes símbolos.</figcaption>
+      </figure>
+    </section>
+  </header>
+
+  <main>
+    <section class="seccion intro">
+      <h2>Una escapada con mucha historia</h2>
+      <p>Ávila combina murallas medievales, calles tranquilas, iglesias, miradores y una gastronomía contundente. Es un destino ideal para una visita cultural de fin de semana.</p>
+    </section>
+
+    <section class="seccion tarjetas" id="historia">
+      <article class="tarjeta destacada">
+        <h2>Historia</h2>
+        <p>La ciudad conserva un casco histórico único, con una muralla medieval impresionante y un conjunto monumental reconocido por su valor patrimonial.</p>
+        <a href="https://www.avila.es/ciudad/historia/item/564-avila-para-sentirte-parte-de-la-historia" target="_blank" rel="noopener noreferrer">Leer sobre la historia de Ávila</a>
+      </article>
+
+      <article class="tarjeta" id="gastronomia">
+        <h2>Gastronomía</h2>
+        <p>En Ávila no se va uno con hambre: chuletón, judías del Barco, yemas de Santa Teresa y cocina castellana para recuperar fuerzas después de caminar.</p>
+        <a href="https://www.avila.es/ciudad/portales-turismo/turismo-en-avila-es/item/5397-guia-gastroturistica" target="_blank" rel="noopener noreferrer">Ver guía gastroturística</a>
+      </article>
+
+      <article class="tarjeta" id="rutas">
+        <h2>Rutas por la ciudad</h2>
+        <p>Una buena ruta puede empezar junto a la muralla, seguir por la Catedral, entrar en el casco histórico y acabar en el Mirador de los Cuatro Postes.</p>
+        <a href="https://www.avila.es/ciudad/portales-turismo/turismo-en-avila-es/item/5554-itinerarios-geolocalizados-para-conocer-avila" target="_blank" rel="noopener noreferrer">Consultar itinerarios geolocalizados</a>
+      </article>
+    </section>
+
+    <section class="seccion galeria" aria-labelledby="titulo-galeria">
+      <h2 id="titulo-galeria">Fotografías de Ávila</h2>
+      <div class="grid-galeria">
+        <figure>
+          <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Avila%20walls.jpg" alt="Vista de las murallas de Ávila" />
+          <figcaption>Murallas medievales</figcaption>
+        </figure>
+        <figure>
+          <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Cathedral%2C%20%C3%81vila.jpg" alt="Catedral de Ávila" />
+          <figcaption>Catedral de Ávila</figcaption>
+        </figure>
+        <figure>
+          <img src="https://commons.wikimedia.org/wiki/Special:FilePath/San%20Vicente%20de%20Avila.jpg" alt="Basílica de San Vicente en Ávila" />
+          <figcaption>Basílica de San Vicente</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="seccion" id="interes">
+      <h2>Puntos de interés</h2>
+      <div class="lista-interes">
+        <div>
+          <h3>Muralla de Ávila</h3>
+          <p>El paseo por la muralla es una de las experiencias más representativas de la ciudad.</p>
+          <a href="https://muralladeavila.com/" target="_blank" rel="noopener noreferrer">Web oficial de la Muralla</a>
+        </div>
+        <div>
+          <h3>Catedral del Salvador</h3>
+          <p>Templo con aspecto de fortaleza, integrado en el conjunto defensivo de la ciudad.</p>
+          <a href="https://www.avilaturismo.com/" target="_blank" rel="noopener noreferrer">Más información turística</a>
+        </div>
+        <div>
+          <h3>Los Cuatro Postes</h3>
+          <p>Un mirador perfecto para ver la ciudad amurallada, especialmente al atardecer.</p>
+          <a href="https://www.turismocastillayleon.com/es/patrimonio-cultura/avila" target="_blank" rel="noopener noreferrer">Portal de Castilla y León</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="seccion turismo" id="turismo">
+      <h2>Enlaces útiles para organizar el viaje</h2>
+      <ul>
+        <li><a href="https://www.avilaturismo.com/" target="_blank" rel="noopener noreferrer">Página oficial de Turismo de Ávila</a></li>
+        <li><a href="https://www.avila.es/ciudad/portales-turismo/turismo-en-avila-es" target="_blank" rel="noopener noreferrer">Turismo en avila.es</a></li>
+        <li><a href="https://www.turismoavila.com/" target="_blank" rel="noopener noreferrer">Turismo de la provincia de Ávila</a></li>
+        <li><a href="https://www.turismocastillayleon.com/es/patrimonio-cultura/avila" target="_blank" rel="noopener noreferrer">Portal de Turismo de Castilla y León</a></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <p>Proyecto web HTML sobre el destino de viaje Ávila.</p>
+    <p>Alumno: Miguel Ángel Izquierdo Martín</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
